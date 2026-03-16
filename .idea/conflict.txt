@@ -1,2 +1,2 @@
-Change from featureA by Ganesh
+FeatureA change by Ganesh
 FeatureB change by Ganesh
